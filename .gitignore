@@ -1,0 +1,8 @@
+node_modules/
+output/playwright/
+cypress/reports/
+cypress/screenshots/
+cypress/videos/
+playwright-report/
+test-results/
+cypress.env.json

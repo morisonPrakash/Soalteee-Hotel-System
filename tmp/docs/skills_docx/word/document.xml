@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas"
+  xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+  xmlns:o="urn:schemas-microsoft-com:office:office"
+  xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+  xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math"
+  xmlns:v="urn:schemas-microsoft-com:vml"
+  xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing"
+  xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"
+  xmlns:w10="urn:schemas-microsoft-com:office:word"
+  xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"
+  xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml"
+  xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup"
+  xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk"
+  xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml"
+  xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape"
+  mc:Ignorable="w14 wp14">
+  <w:body>
+    <w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">Available Codex Skills</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Generated on April 3, 2026.</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">This document lists every skill currently available in the environment and the path to each SKILL.md file.</w:t></w:r></w:p>
+    <w:p/>
+    <w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">doc</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Path: C:\Users\innov\.codex\skills\doc\SKILL.md</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Extension: .md</w:t></w:r></w:p>
+    <w:p/>
+    <w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">imagegen</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Path: C:\Users\innov\.codex\skills\imagegen\SKILL.md</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Extension: .md</w:t></w:r></w:p>
+    <w:p/>
+    <w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">openai-docs</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Path: C:\Users\innov\.codex\skills\openai-docs\SKILL.md</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Extension: .md</w:t></w:r></w:p>
+    <w:p/>
+    <w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">pdf</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Path: C:\Users\innov\.codex\skills\pdf\SKILL.md</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Extension: .md</w:t></w:r></w:p>
+    <w:p/>
+    <w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">playwright</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Path: C:\Users\innov\.codex\skills\playwright\SKILL.md</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Extension: .md</w:t></w:r></w:p>
+    <w:p/>
+    <w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">playwright-interactive</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Path: C:\Users\innov\.codex\skills\playwright-interactive\SKILL.md</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Extension: .md</w:t></w:r></w:p>
+    <w:p/>
+    <w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">screenshot</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Path: C:\Users\innov\.codex\skills\screenshot\SKILL.md</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Extension: .md</w:t></w:r></w:p>
+    <w:p/>
+    <w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">security-best-practices</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Path: C:\Users\innov\.codex\skills\security-best-practices\SKILL.md</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Extension: .md</w:t></w:r></w:p>
+    <w:p/>
+    <w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">security-threat-model</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Path: C:\Users\innov\.codex\skills\security-threat-model\SKILL.md</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Extension: .md</w:t></w:r></w:p>
+    <w:p/>
+    <w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">spreadsheet</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Path: C:\Users\innov\.codex\skills\spreadsheet\SKILL.md</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Extension: .md</w:t></w:r></w:p>
+    <w:p/>
+    <w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">imagegen (system)</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Path: C:\Users\innov\.codex\skills\.system\imagegen\SKILL.md</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Extension: .md</w:t></w:r></w:p>
+    <w:p/>
+    <w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">openai-docs (system)</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Path: C:\Users\innov\.codex\skills\.system\openai-docs\SKILL.md</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Extension: .md</w:t></w:r></w:p>
+    <w:p/>
+    <w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">plugin-creator</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Path: C:\Users\innov\.codex\skills\.system\plugin-creator\SKILL.md</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Extension: .md</w:t></w:r></w:p>
+    <w:p/>
+    <w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">skill-creator</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Path: C:\Users\innov\.codex\skills\.system\skill-creator\SKILL.md</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Extension: .md</w:t></w:r></w:p>
+    <w:p/>
+    <w:p><w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">skill-installer</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Path: C:\Users\innov\.codex\skills\.system\skill-installer\SKILL.md</w:t></w:r></w:p>
+    <w:p><w:r><w:t xml:space="preserve">Extension: .md</w:t></w:r></w:p>
+    <w:p/>
+    <w:sectPr>
+      <w:pgSz w:w="12240" w:h="15840"/>
+      <w:pgMar w:top="1440" w:right="1440" w:bottom="1440" w:left="1440" w:header="708" w:footer="708" w:gutter="0"/>
+      <w:cols w:space="708"/>
+      <w:docGrid w:linePitch="360"/>
+    </w:sectPr>
+  </w:body>
+</w:document>

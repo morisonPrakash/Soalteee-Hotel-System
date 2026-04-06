@@ -1,0 +1,27 @@
+{
+  "name": "soaltee-playwright-automation",
+  "version": "1.0.0",
+  "description": "A simple Playwright automation project for demo and interview use.",
+  "main": "src/run-saucedemo.js",
+  "scripts": {
+    "start": "node src/run-saucedemo.js",
+    "test:demo": "node src/run-saucedemo.js",
+    "cy:open": "cypress open",
+    "cy:run": "cypress run --browser electron",
+    "cy:report": "cypress run --browser electron --reporter cypress-mochawesome-reporter"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "demo"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.54.2"
+  },
+  "devDependencies": {
+    "cypress": "^15.13.0",
+    "cypress-mochawesome-reporter": "^4.0.2"
+  }
+}
